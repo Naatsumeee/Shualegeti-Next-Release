@@ -20,6 +20,25 @@
         "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-pdf-fonts-cn-1.0.0/pdf-fonts-cn-1.0.0.pack.zip",
         "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-pdf-fonts-cn-1.0.0/pdf-fonts-cn-1.0.0.pack.zip"
       ]
+    },
+    {
+      "id": "top.naatsumeee.pack.rapidocr-ppv5",
+      "name": "RapidOCR PP-OCRv5 高精度模型包",
+      "version": "1.0.0",
+      "versionCode": 100,
+      "type": "ASSET_PACK",
+      "description": "PP-OCRv5 文本检测/方向/识别模型 + PP-DocLayout-S 版面分析模型，按需下载解锁高精度双栏离线 OCR",
+      "trustLevel": "OFFICIAL",
+      "provides": ["ocr.rapidocr.ppv5", "layout.doclayout"],
+      "permissions": [],
+      "minHostApi": 1,
+      "sizeBytes": 23641597,
+      "sha256": "a4f351de04b2dd491f9f76376615b1ec403b3fd1f4e85e9faa4ef74c8dc9c6bf",
+      "signature": "xnK8pT/JxFZB/KgVcaHx5raW+zeGrLPZXj6/GjLuhk9+i/wE72gQwnbxgIPJ249kbKb3u0l69Eq/zltDY56jDQ==",
+      "downloads": [
+        "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-rapidocr-ppv5-1.0.0/rapidocr-ppv5-1.0.0.pack.zip",
+        "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-rapidocr-ppv5-1.0.0/rapidocr-ppv5-1.0.0.pack.zip"
+      ]
     }
   ],
   "revokedPluginIds": []
