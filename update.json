@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "versionCode": 1000,
+  "releaseNotes": "Shualegeti-Next 0.1.0：9 模块架构、Room v1 同步就绪、混合插件化底座与中文 PDF 字体按需资源包",
+  "releaseUrl": "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases",
+  "downloadUrl": "",
+  "fallbackDownloadUrl": ""
+}

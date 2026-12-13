@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-13",
+  "plugins": [
+    {
+      "id": "top.naatsumeee.pack.pdf-fonts-cn",
+      "name": "中文 PDF 字体包",
+      "version": "1.0.0",
+      "versionCode": 100,
+      "type": "ASSET_PACK",
+      "description": "思源黑体 Bold 与思源宋体 Regular 中文字库，用于错题本与题库 PDF 导出排版",
+      "trustLevel": "OFFICIAL",
+      "provides": ["pdf.fonts.cn"],
+      "permissions": [],
+      "minHostApi": 1,
+      "sizeBytes": 4188787,
+      "sha256": "4a34b50b3e3285e06e7b40de47bcb4e8341978c103026604d422c28c341cedfb",
+      "signature": "wqbIiOPEGo9Yyr4p1ih6fRatO5l1qz/yutS7fScw+VhMUutUzUeyEywG8RzMSm5Ft/5noAU1FQhjCiYjglvcCw==",
+      "downloads": [
+        "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-pdf-fonts-cn-1.0.0/pdf-fonts-cn-1.0.0.pack.zip",
+        "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-pdf-fonts-cn-1.0.0/pdf-fonts-cn-1.0.0.pack.zip"
+      ]
+    }
+  ],
+  "revokedPluginIds": []
+}
