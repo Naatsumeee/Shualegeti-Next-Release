@@ -48,10 +48,10 @@
     {
       "id": "top.naatsumeee.plugin.knowledge-studio",
       "name": "知识库与 AI 出题工坊",
-      "version": "1.0.1",
-      "versionCode": 101,
+      "version": "1.1.0",
+      "versionCode": 110,
       "type": "MINIAPP",
-      "description": "离线知识库大纲（含导航滑块与自动序号）、神经图谱、AI SVG/HTML 原理图、.kbk 导入导出与定制 AI 出题（支持独立热更新）",
+      "description": "离线知识库大纲（含导航滑块、树状引导线与自动序号）、Obsidian 神经图谱（完整力度/外观调节）、AI SVG/HTML 原理图、.kbk 导入导出与定制 AI 出题（支持独立热更新）",
       "trustLevel": "OFFICIAL",
       "provides": [],
       "permissions": [
@@ -64,12 +64,12 @@
         "storage.private"
       ],
       "minHostApi": 1,
-      "sizeBytes": 32542,
-      "sha256": "c45a210ea2ab084c8456e4aacdce928846a8df8c6cfdca54d7937f37d1a1caa1",
-      "signature": "HLPScDkUS57D0q5WGzT6EreX7YF9oSdGcWsyifXnZJ/14tnjB7kjmN5QFN1Gef5AvttFgVxsimajSZz11sM1Bg==",
+      "sizeBytes": 45081,
+      "sha256": "7b7dbafb59577797989daca3e3d75d1104abada1a88678ea1b78d450bbeaa373",
+      "signature": "t1O820G43b50iorUSfNATQp3EeC1CU2wOPLgTCMc5287qtdubT8nGjXvB6Pv66Eas47T4xyCiwcr5VRvxn85CA==",
       "downloads": [
-        "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/plugin-knowledge-studio-1.0.1/knowledge-studio-1.0.1.shua-plugin",
-        "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/plugin-knowledge-studio-1.0.1/knowledge-studio-1.0.1.shua-plugin"
+        "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/plugin-knowledge-studio-1.1.0/knowledge-studio-1.1.0.shua-plugin",
+        "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/plugin-knowledge-studio-1.1.0/knowledge-studio-1.1.0.shua-plugin"
       ]
     }
   ],
