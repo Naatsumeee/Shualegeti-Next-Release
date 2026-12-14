@@ -1,77 +1,85 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2026-12-14",
-  "plugins": [
-    {
-      "id": "top.naatsumeee.pack.pdf-fonts-cn",
-      "name": "中文 PDF 字体包",
-      "version": "1.0.0",
-      "versionCode": 100,
-      "type": "ASSET_PACK",
-      "description": "思源黑体 Bold 与思源宋体 Regular 中文字库，用于错题本与题库 PDF 导出排版",
-      "trustLevel": "OFFICIAL",
-      "provides": [
-        "pdf.fonts.cn"
-      ],
-      "permissions": [],
-      "minHostApi": 1,
-      "sizeBytes": 4188787,
-      "sha256": "4a34b50b3e3285e06e7b40de47bcb4e8341978c103026604d422c28c341cedfb",
-      "signature": "wqbIiOPEGo9Yyr4p1ih6fRatO5l1qz/yutS7fScw+VhMUutUzUeyEywG8RzMSm5Ft/5noAU1FQhjCiYjglvcCw==",
-      "downloads": [
-        "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-pdf-fonts-cn-1.0.0/pdf-fonts-cn-1.0.0.pack.zip",
-        "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-pdf-fonts-cn-1.0.0/pdf-fonts-cn-1.0.0.pack.zip"
-      ]
-    },
-    {
-      "id": "top.naatsumeee.pack.rapidocr-ppv5",
-      "name": "RapidOCR PP-OCRv5 高精度模型包",
-      "version": "1.0.0",
-      "versionCode": 100,
-      "type": "ASSET_PACK",
-      "description": "PP-OCRv5 文本检测/方向/识别模型 + PP-DocLayout-S 版面分析模型，按需下载解锁高精度双栏离线 OCR",
-      "trustLevel": "OFFICIAL",
-      "provides": [
-        "ocr.rapidocr.ppv5",
-        "layout.doclayout"
-      ],
-      "permissions": [],
-      "minHostApi": 1,
-      "sizeBytes": 23641597,
-      "sha256": "a4f351de04b2dd491f9f76376615b1ec403b3fd1f4e85e9faa4ef74c8dc9c6bf",
-      "signature": "xnK8pT/JxFZB/KgVcaHx5raW+zeGrLPZXj6/GjLuhk9+i/wE72gQwnbxgIPJ249kbKb3u0l69Eq/zltDY56jDQ==",
-      "downloads": [
-        "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-rapidocr-ppv5-1.0.0/rapidocr-ppv5-1.0.0.pack.zip",
-        "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-rapidocr-ppv5-1.0.0/rapidocr-ppv5-1.0.0.pack.zip"
-      ]
-    },
-    {
-      "id": "top.naatsumeee.plugin.knowledge-studio",
-      "name": "知识库与 AI 出题工坊",
-      "version": "1.2.0",
-      "versionCode": 120,
-      "type": "MINIAPP",
-      "description": "离线知识库大纲（含导航滑块、树状引导线与自动序号）、Obsidian 神经图谱（完整力度/外观调节）、AI SVG/HTML 原理图、.kbk 导入导出与定制 AI 出题（支持独立热更新）",
-      "trustLevel": "OFFICIAL",
-      "provides": [],
-      "permissions": [
-        "bank.read",
-        "bank.write",
-        "knowledge.read",
-        "knowledge.write",
-        "attachment.write",
-        "ai.chat",
-        "storage.private"
-      ],
-      "minHostApi": 1,
-      "sizeBytes": 54678,
-      "sha256": "dbebe5fe808c41d7810370212e95d4368e7b2c3763d2515d2dc84df5286f433f",
-      "signature": "2qN4q3e42iEynFPqI+GhG6okof9wNV6LWTjFc7MuG4p3M218lRxvUD9gF1BWL32fZQ3WULjX0c6O2pOctZ9CCQ==",
-      "downloads": [
-        "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/plugin-knowledge-studio-1.2.0/knowledge-studio-1.2.0.shua-plugin",
-        "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/plugin-knowledge-studio-1.2.0/knowledge-studio-1.2.0.shua-plugin"
-      ]
-    }
-  ],
-  "revokedPluginIds": []
+    "schemaVersion":  1,
+    "updatedAt":  "2026-12-14",
+    "plugins":  [
+                    {
+                        "id":  "top.naatsumeee.pack.pdf-fonts-cn",
+                        "name":  "中文 PDF 字体包",
+                        "version":  "1.0.0",
+                        "versionCode":  100,
+                        "type":  "ASSET_PACK",
+                        "description":  "思源黑体 Bold 与思源宋体 Regular 中文字库，用于错题本与题库 PDF 导出排版",
+                        "trustLevel":  "OFFICIAL",
+                        "provides":  [
+                                         "pdf.fonts.cn"
+                                     ],
+                        "permissions":  [
+
+                                        ],
+                        "minHostApi":  1,
+                        "sizeBytes":  4188787,
+                        "sha256":  "4a34b50b3e3285e06e7b40de47bcb4e8341978c103026604d422c28c341cedfb",
+                        "signature":  "wqbIiOPEGo9Yyr4p1ih6fRatO5l1qz/yutS7fScw+VhMUutUzUeyEywG8RzMSm5Ft/5noAU1FQhjCiYjglvcCw==",
+                        "downloads":  [
+                                          "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-pdf-fonts-cn-1.0.0/pdf-fonts-cn-1.0.0.pack.zip",
+                                          "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-pdf-fonts-cn-1.0.0/pdf-fonts-cn-1.0.0.pack.zip"
+                                      ]
+                    },
+                    {
+                        "id":  "top.naatsumeee.pack.rapidocr-ppv5",
+                        "name":  "RapidOCR PP-OCRv5 高精度模型包",
+                        "version":  "1.0.0",
+                        "versionCode":  100,
+                        "type":  "ASSET_PACK",
+                        "description":  "PP-OCRv5 文本检测/方向/识别模型 + PP-DocLayout-S 版面分析模型，按需下载解锁高精度双栏离线 OCR",
+                        "trustLevel":  "OFFICIAL",
+                        "provides":  [
+                                         "ocr.rapidocr.ppv5",
+                                         "layout.doclayout"
+                                     ],
+                        "permissions":  [
+
+                                        ],
+                        "minHostApi":  1,
+                        "sizeBytes":  23641597,
+                        "sha256":  "a4f351de04b2dd491f9f76376615b1ec403b3fd1f4e85e9faa4ef74c8dc9c6bf",
+                        "signature":  "xnK8pT/JxFZB/KgVcaHx5raW+zeGrLPZXj6/GjLuhk9+i/wE72gQwnbxgIPJ249kbKb3u0l69Eq/zltDY56jDQ==",
+                        "downloads":  [
+                                          "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-rapidocr-ppv5-1.0.0/rapidocr-ppv5-1.0.0.pack.zip",
+                                          "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-rapidocr-ppv5-1.0.0/rapidocr-ppv5-1.0.0.pack.zip"
+                                      ]
+                    },
+                    {
+                        "id":  "top.naatsumeee.plugin.knowledge-studio",
+                        "name":  "知识库与 AI 出题工坊",
+                        "version":  "1.2.1",
+                        "versionCode":  121,
+                        "type":  "MINIAPP",
+                        "description":  "离线知识库大纲（含导航滑块、树状引导线与自动序号）、Obsidian 神经图谱（完整力度/外观调节）、AI SVG/HTML 原理图、.kbk 导入导出与定制 AI 出题（支持独立热更新）",
+                        "trustLevel":  "OFFICIAL",
+                        "provides":  [
+
+                                     ],
+                        "permissions":  [
+                                            "bank.read",
+                                            "bank.write",
+                                            "knowledge.read",
+                                            "knowledge.write",
+                                            "attachment.write",
+                                            "ai.chat",
+                                            "storage.private"
+                                        ],
+                        "minHostApi":  1,
+                        "sizeBytes":  56149,
+                        "sha256":  "aa92584fb4e69e0cd34cc34ede815b06d25eb6b38d3afa02d55b1a4b8cf6a796",
+                        "signature":  "41PNDDIBzWA04BAstWxnB8KNklKm4B/leIqHq/dK909ziiMS2SRIGqxsrYW3zaWnJy6DNWwoOcVqh0PM61yKCQ==",
+                        "downloads":  [
+                                          "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/plugin-knowledge-studio-1.2.1/knowledge-studio-1.2.1.shua-plugin",
+                                          "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/plugin-knowledge-studio-1.2.1/knowledge-studio-1.2.1.shua-plugin"
+                                      ]
+                    }
+                ],
+    "revokedPluginIds":  [
+
+                         ]
 }
