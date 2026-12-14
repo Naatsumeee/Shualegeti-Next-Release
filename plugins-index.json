@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "updatedAt":  "2026-12-13",
+    "updatedAt":  "2026-12-14",
     "plugins":  [
                     {
                         "id":  "top.naatsumeee.pack.pdf-fonts-cn",
@@ -71,6 +71,30 @@
                         "downloads":  [
                                           "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-camera-scan-1.0.0/camera-scan-1.0.0.pack.zip",
                                           "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-camera-scan-1.0.0/camera-scan-1.0.0.pack.zip"
+                                      ]
+                    },
+                    {
+                        "id":  "top.naatsumeee.pack.knowledge-suite",
+                        "name":  "知识库与 AI 出题套件",
+                        "version":  "1.0.0",
+                        "versionCode":  100,
+                        "type":  "ASSET_PACK",
+                        "description":  "启用知识库树状大纲（含导航滑块与自动序号）、神经图谱、.kbk 导入导出与基于知识点的 AI 定制出题功能",
+                        "trustLevel":  "OFFICIAL",
+                        "provides":  [
+                                         "knowledge.workspace",
+                                         "ai.practice"
+                                     ],
+                        "permissions":  [
+
+                                        ],
+                        "minHostApi":  1,
+                        "sizeBytes":  1185,
+                        "sha256":  "b2466b028771f3b11e37bbb65562dcc9793cccc5e0d178cb698b399567cd6dd0",
+                        "signature":  "v11pIVqlzMnjo0wRZbQk7vP0CR5YEiojvXyom8AgWTZBNIo+k8OJ7KdeXwR7yeqlyQzI8y/IW41Km1XVbD1kCw==",
+                        "downloads":  [
+                                          "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-knowledge-suite-1.0.0/knowledge-suite-1.0.0.pack.zip",
+                                          "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/pack-knowledge-suite-1.0.0/knowledge-suite-1.0.0.pack.zip"
                                       ]
                     }
                 ],
