@@ -52,8 +52,8 @@
                     {
                         "id":  "top.naatsumeee.plugin.knowledge-studio",
                         "name":  "知识库与 AI 出题工坊",
-                        "version":  "1.2.5",
-                        "versionCode":  125,
+                        "version":  "1.2.6",
+                        "versionCode":  126,
                         "type":  "MINIAPP",
                         "description":  "离线知识库大纲（含导航滑块、树状引导线与自动序号）、Obsidian 神经图谱（完整力度/外观调节）、AI SVG/HTML 原理图、.kbk 导入导出与定制 AI 出题（支持独立热更新）",
                         "trustLevel":  "OFFICIAL",
@@ -70,12 +70,12 @@
                                             "storage.private"
                                         ],
                         "minHostApi":  1,
-                        "sizeBytes":  401371,
-                        "sha256":  "064ee864ccff46ef05d530374f0bab824f864da6e626fcf3e833e3a54d735311",
-                        "signature":  "v4aqndkkBfdnfBmFxVerjRBSVC8Hl9DHrnhiK7dFYg+Oecjkx9v3EthnEStKnG77aLUSZzBRmbAeXD+BGNQtCg==",
+                        "sizeBytes":  402947,
+                        "sha256":  "412aa77a2d35598fa6677470ba59fe7dca4eef2a07fcfb95fc3a682bd6397555",
+                        "signature":  "4PuLWC75FG2/ytyO25n0Op/3coJGjpUwul6IaPAXnRxOnpSE2v4RX4jYTXOlJekWeXTMnJh0dbPK0LKJQBbUCA==",
                         "downloads":  [
-                                          "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/plugin-knowledge-studio-1.2.5/knowledge-studio-1.2.5.shua-plugin",
-                                          "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/plugin-knowledge-studio-1.2.5/knowledge-studio-1.2.5.shua-plugin"
+                                          "https://gitee.com/Naatsumeee/Shualegeti-Next-Release/releases/download/plugin-knowledge-studio-1.2.6/knowledge-studio-1.2.6.shua-plugin",
+                                          "https://github.com/Naatsumeee/Shualegeti-Next-Release/releases/download/plugin-knowledge-studio-1.2.6/knowledge-studio-1.2.6.shua-plugin"
                                       ]
                     }
                 ],
